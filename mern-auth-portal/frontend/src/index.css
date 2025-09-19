@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #1f1f1f;
+  padding: 24px;
+}
+
+.container {
+  max-width: 50%;
+  width: 50%;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 12px;
+  border: 1px solid #f6d7e6;
+}
+
+h1, h2, h3 {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #1f1f1f;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #6b6b6b;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #f1b8cf;
+  border-radius: 8px;
+  font-size: 16px;
+  background: #fff;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #ff7aa7;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #ff6b9f;
+}
+
+.link {
+  text-align: center;
+  margin-top: 14px;
+}
+
+.link a {
+  color: #ff6b9f;
+  text-decoration: none;
+}
+
+.error {
+  color: #e11d48;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.success {
+  color: #16a34a;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.navbar {
+  background: #ffffff;
+  border: 1px solid #f6d7e6;
+  padding: 10px 0;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+
+.navbar-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand {
+  color: #ff6b9f;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navbar-nav {
+  display: flex;
+  gap: 12px;
+}
+
+.nav-button {
+  background: #ff7aa7;
+  color: #ffffff;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.user-info {
+  background: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid #f6d7e6;
+  margin-bottom: 18px;
+}
+
+.info-item {
+  margin-bottom: 10px;
+  padding: 10px;
+  background: #ffffff;
+  border-radius: 8px;
+  border-left: 4px solid #ff7aa7;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #6b6b6b;
+}
+
+.info-value {
+  margin-top: 4px;
+}
